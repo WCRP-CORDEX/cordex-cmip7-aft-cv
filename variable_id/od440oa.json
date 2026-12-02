@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "od440oa",
+    "long_name": "Organic Matter Aerosol Optical Thickness at 440nm"
+}

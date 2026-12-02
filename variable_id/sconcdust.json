@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "sconcdust",
+    "long_name": "Surface Concentration of Dust"
+}

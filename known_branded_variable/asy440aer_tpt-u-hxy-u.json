@@ -1,0 +1,23 @@
+{
+    "type": "known_branded_variable",
+    "@context": "000_context.jsonld",
+    "id": "asy440aer_tpt-u-hxy-u",
+    "table_id": [
+        "3hr"
+    ],
+    "compound_name": [
+        "3hr.asy440aer"
+    ],
+    "frequency": [
+        "3hr"
+    ],
+    "long_name": [
+        "Aerosol Asymmetry Parameter at 440 nm"
+    ],
+    "cell_measures": [
+        "area: areacella"
+    ],
+    "realm": [
+        "aerosol"
+    ]
+}

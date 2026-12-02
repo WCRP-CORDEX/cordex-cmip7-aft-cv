@@ -1,0 +1,23 @@
+{
+    "type": "known_branded_variable",
+    "@context": "000_context.jsonld",
+    "id": "od440aer_tpt-u-hxy-u",
+    "table_id": [
+        "3hr"
+    ],
+    "compound_name": [
+        "3hr.od440aer"
+    ],
+    "frequency": [
+        "3hr"
+    ],
+    "long_name": [
+        "Ambient Aerosol Optical Thickness at 440nm"
+    ],
+    "cell_measures": [
+        "area: areacella"
+    ],
+    "realm": [
+        "aerosol"
+    ]
+}

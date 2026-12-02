@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "sconcoa",
+    "long_name": "Surface Concentration of Organic Matter Aerosol"
+}

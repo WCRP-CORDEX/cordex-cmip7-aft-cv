@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "od1000aer",
+    "long_name": "Ambient Aerosol Optical Thickness at 1000nm"
+}

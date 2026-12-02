@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "sftgif",
+    "long_name": "Percentage of the Grid Cell Covered by Glacier"
+}

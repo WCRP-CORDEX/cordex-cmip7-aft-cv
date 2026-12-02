@@ -1,0 +1,7 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "siconca",
+    "description": "Percentage of grid cell covered by sea ice",
+    "long_name": "Sea-Ice Area Percentage (Atmospheric Grid)"
+}

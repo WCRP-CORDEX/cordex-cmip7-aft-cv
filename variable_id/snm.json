@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "snm",
+    "long_name": "Surface Snow Melt"
+}

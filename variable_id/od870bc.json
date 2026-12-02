@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "od870bc",
+    "long_name": "Black Carbon Aerosol Optical Thickness at 870nm"
+}

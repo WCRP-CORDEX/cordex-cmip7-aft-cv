@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "ps",
+    "long_name": "Surface Air Pressure"
+}

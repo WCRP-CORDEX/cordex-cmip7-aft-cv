@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "hus100",
+    "long_name": "Specific Humidity at 100hPa"
+}

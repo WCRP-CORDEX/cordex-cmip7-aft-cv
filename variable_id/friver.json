@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "friver",
+    "long_name": "Water Flux into Sea Water from Rivers"
+}

@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "capemax",
+    "long_name": "Daily Maximum Convective Available Potential Energy"
+}

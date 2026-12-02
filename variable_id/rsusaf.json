@@ -1,0 +1,7 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "rsusaf",
+    "long_name": "Surface Upwelling Aerosol-Free Shortwave Radiation",
+    "standard_name": "surface_upwelling_shortwave_flux_in_air"
+}

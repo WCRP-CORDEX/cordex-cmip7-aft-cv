@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "sconcnh4",
+    "long_name": "Surface Concentration of Ammonium"
+}

@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "drydust",
+    "long_name": "Dry Deposition Rate of Dust"
+}

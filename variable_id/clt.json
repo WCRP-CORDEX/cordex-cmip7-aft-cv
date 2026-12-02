@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "clt",
+    "long_name": "Total Cloud Cover Percentage"
+}

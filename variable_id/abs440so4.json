@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "abs440so4",
+    "long_name": "Sulfate Aerosol Absorption Optical Thickness at 440 nm"
+}

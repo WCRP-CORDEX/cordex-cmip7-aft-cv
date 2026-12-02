@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "sfturf",
+    "long_name": "Percentage of the Grid Cell Occupied by Urban Area"
+}

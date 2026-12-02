@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "volcello",
+    "long_name": "Ocean Grid-Cell Volume"
+}

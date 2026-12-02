@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "mrsofc",
+    "long_name": "Capacity of Soil to Store Water  (Field Capacity)"
+}

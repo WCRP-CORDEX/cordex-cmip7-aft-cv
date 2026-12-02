@@ -1,0 +1,7 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "rsut",
+    "description": "at the top of the atmosphere",
+    "long_name": "TOA Outgoing Shortwave Radiation"
+}

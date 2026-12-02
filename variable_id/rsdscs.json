@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "rsdscs",
+    "long_name": "Surface Downwelling Clear-Sky Shortwave Radiation"
+}

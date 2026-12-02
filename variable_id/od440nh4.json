@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "od440nh4",
+    "long_name": "Ammonium Aerosol Optical Thickness at 440nm"
+}

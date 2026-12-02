@@ -1,0 +1,7 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "pr",
+    "description": "includes both liquid and solid phases",
+    "long_name": "Precipitation"
+}

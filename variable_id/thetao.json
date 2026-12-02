@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "thetao",
+    "long_name": "Sea Water Potential Temperature"
+}

@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "sconcno3",
+    "long_name": "Surface Concentration of Nitrate"
+}

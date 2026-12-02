@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "cape",
+    "long_name": "Convective Available Potential Energy"
+}

@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "mrso",
+    "long_name": "Total Soil Moisture Content"
+}

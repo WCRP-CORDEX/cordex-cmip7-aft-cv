@@ -1,0 +1,7 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "od550nh4",
+    "description": "1hr optional (considered for Tier1)",
+    "long_name": "Ammonium Aerosol Optical Thickness at 550nm"
+}

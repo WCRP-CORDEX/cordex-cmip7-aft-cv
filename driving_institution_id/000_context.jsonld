@@ -1,0 +1,10 @@
+{
+    "@context": {
+        "id": "@id",
+        "type": "@type",
+        "@base": "https://esgvoc.ipsl.fr/resource/universe/organisation/",
+        "organisation": "https://esgvoc.ipsl.fr/resource/universe/organisation",
+
+        "established":{"@id":"https://schema.org/foundingDate"}
+    }
+}

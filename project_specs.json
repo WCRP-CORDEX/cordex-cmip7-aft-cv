@@ -1,0 +1,287 @@
+{
+  "project_id": "cordex-cmip6",
+  "description": "TODO?",
+  "drs_specs": [
+    {
+      "type": "directory",
+      "separator": "/",
+      "parts": [
+        {
+          "collection_id": "activity_id",
+          "is_required": true,
+          "kind": "collection"
+        },
+        {
+          "collection_id": "domain_id",
+          "is_required": true,
+          "kind": "collection"
+        },
+        {
+          "collection_id": "institution_id",
+          "is_required": true,
+          "kind": "collection"
+        },
+        {
+          "collection_id": "driving_source_id",
+          "is_required": true,
+          "kind": "collection"
+        },
+        {
+          "collection_id": "driving_experiment_id",
+          "is_required": true,
+          "kind": "collection"
+        },
+        {
+          "collection_id": "driving_variant_label",
+          "is_required": true,
+          "kind": "collection"
+        },
+        {
+          "collection_id": "source_id",
+          "is_required": true,
+          "kind": "collection"
+        },
+        {
+          "collection_id": "version_realization",
+          "is_required": true,
+          "kind": "collection"
+        },
+        {
+          "collection_id": "frequency",
+          "is_required": true,
+          "kind": "collection"
+        },
+        {
+          "collection_id": "variable_id",
+          "is_required": true,
+          "kind": "collection"
+        },
+        {
+          "collection_id": "version",
+          "is_required": true,
+          "kind": "collection"
+        }
+      ]
+    },
+    {
+      "type": "file_name",
+      "separator": "_",
+      "properties": {
+        "extension": "nc",
+        "extension_separator": "."
+      },
+      "parts": [
+        {
+          "collection_id": "variable_id",
+          "is_required": true,
+          "kind": "collection"
+        },
+        {
+          "collection_id": "domain_id",
+          "is_required": true,
+          "kind": "collection"
+        },
+        {
+          "collection_id": "driving_source_id",
+          "is_required": true,
+          "kind": "collection"
+        },
+        {
+          "collection_id": "driving_experiment_id",
+          "is_required": true,
+          "kind": "collection"
+        },
+        {
+          "collection_id": "driving_variant_label",
+          "is_required": true,
+          "kind": "collection"
+        },
+        {
+          "collection_id": "institution_id",
+          "is_required": true,
+          "kind": "collection"
+        },
+        {
+          "collection_id": "source_id",
+          "is_required": true,
+          "kind": "collection"
+        },
+        {
+          "collection_id": "version_realization",
+          "is_required": true,
+          "kind": "collection"
+        },
+        {
+          "collection_id": "frequency",
+          "is_required": true,
+          "kind": "collection"
+        },
+        {
+          "collection_id": "time_range",
+          "is_required": false,
+          "kind": "collection"
+        }
+      ]
+    },
+    {
+      "type": "dataset_id",
+      "separator": ".",
+      "parts": [
+        {
+          "collection_id": "domain_id",
+          "is_required": true,
+          "kind": "collection"
+        },
+        {
+          "collection_id": "institution_id",
+          "is_required": true,
+          "kind": "collection"
+        },
+        {
+          "collection_id": "driving_source_id",
+          "is_required": true,
+          "kind": "collection"
+        },
+        {
+          "collection_id": "driving_experiment_id",
+          "is_required": true,
+          "kind": "collection"
+        },
+        {
+          "collection_id": "driving_institution_id",
+          "is_required": true,
+          "kind": "collection"
+        },
+        {
+          "collection_id": "frequency",
+          "is_required": true,
+          "kind": "collection"
+        }
+      ]
+    }
+  ],
+  "global_attributes_specs": {
+    "specs": {
+      "activity_id": {
+        "source_collection": "activity_id",
+        "value_type": "string"
+      },
+      "comment": {
+        "source_collection": "comment",
+        "value_type": "string"
+      },
+      "contact": {
+        "source_collection": "contact",
+        "value_type": "string"
+      },
+      "Conventions": {
+        "source_collection": "conventions",
+        "value_type": "string"
+      },
+      "creation_date": {
+        "source_collection": "creation_date",
+        "value_type": "string"
+      },
+      "domain": {
+        "source_collection": "domain_id",
+        "value_type": "string",
+        "specific_key": "description"
+      },
+      "domain_id": {
+        "source_collection": "domain_id",
+        "value_type": "string"
+      },
+      "driving_experiment": {
+        "source_collection": "driving_experiment_id",
+        "value_type": "string",
+        "specific_key": "experiment"
+      },
+      "driving_experiment_id": {
+        "source_collection": "driving_experiment_id",
+        "value_type": "string"
+      },
+      "driving_institution_id": {
+        "source_collection": "driving_institution_id",
+        "value_type": "string"
+      },
+      "driving_source_id": {
+        "source_collection": "driving_source_id",
+        "value_type": "string"
+      },
+      "driving_variant_label": {
+        "source_collection": "driving_variant_label",
+        "value_type": "string"
+      },
+      "frequency": {
+        "source_collection": "frequency",
+        "value_type": "string"
+      },
+      "grid": {
+        "source_collection": "grid",
+        "value_type": "string"
+      },
+      "history": {
+        "source_collection": "history",
+        "value_type": "string"
+      },
+      "institution": {
+        "source_collection": "institution_id",
+        "value_type": "string",
+        "specific_key": "name"
+      },
+      "institution_id": {
+        "source_collection": "institution_id",
+        "value_type": "string"
+      },
+      "license": {
+        "source_collection": "license",
+        "value_type": "string"
+      },
+      "mip_era": {
+        "source_collection": "mip_era",
+        "value_type": "string"
+      },
+      "product": {
+        "source_collection": "product",
+        "value_type": "string"
+      },
+      "project_id": {
+        "source_collection": "project_id",
+        "value_type": "string"
+      },
+      "references": {
+        "source_collection": "references",
+        "value_type": "string"
+      },
+      "source": {
+        "source_collection": "source_id",
+        "value_type": "string",
+        "specific_key": "label_extended"
+      },
+      "source_id": {
+        "source_collection": "source_id",
+        "value_type": "string"
+      },
+      "source_type": {
+        "source_collection": "source_type",
+        "value_type": "string"
+      },
+      "tracking_id": {
+        "source_collection": "tracking_id",
+        "value_type": "string"
+      },
+      "variable_id": {
+        "source_collection": "variable_id",
+        "value_type": "string"
+      },
+      "version_realization": {
+        "source_collection": "version_realization",
+        "value_type": "string"
+      },
+      "version_realization_info": {
+        "source_collection": "version_realization_info",
+        "value_type": "string"
+      }
+    }
+  }
+}

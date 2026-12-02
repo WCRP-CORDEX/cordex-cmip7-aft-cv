@@ -1,0 +1,26 @@
+{
+    "type": "known_branded_variable",
+    "@context": "000_context.jsonld",
+    "id": "ext550ss_tavg-p19-hxy-u",
+    "table_id": [
+        "day",
+        "mon"
+    ],
+    "compound_name": [
+        "day.ext550ss",
+        "mon.ext550ss"
+    ],
+    "frequency": [
+        "day",
+        "mon"
+    ],
+    "long_name": [
+        "Sea-salt Aerosol Extinction Coefficient"
+    ],
+    "cell_measures": [
+        "area: areacella"
+    ],
+    "realm": [
+        "aerosol"
+    ]
+}

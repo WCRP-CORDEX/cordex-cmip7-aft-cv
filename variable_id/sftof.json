@@ -1,0 +1,7 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "sftof",
+    "description": "This is the area fraction at the ocean surface.",
+    "long_name": "Sea Area Percentage"
+}

@@ -1,0 +1,7 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "rluscs",
+    "long_name": "Surface Upwelling Clear-Sky Longwave Radiation",
+    "standard_name": "surface_upwelling_longwave_flux_in_air_assuming_clear_sky"
+}

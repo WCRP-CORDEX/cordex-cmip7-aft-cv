@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "cdnc",
+    "long_name": "Cloud Liquid Droplet Number Concentration"
+}

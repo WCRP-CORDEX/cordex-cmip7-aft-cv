@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "scat550aer",
+    "long_name": "Aerosol Scattering Coefficient"
+}

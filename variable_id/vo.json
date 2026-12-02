@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "vo",
+    "long_name": "Sea Water Y Velocity"
+}

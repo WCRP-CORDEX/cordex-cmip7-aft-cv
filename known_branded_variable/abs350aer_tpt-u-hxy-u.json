@@ -1,0 +1,23 @@
+{
+    "type": "known_branded_variable",
+    "@context": "000_context.jsonld",
+    "id": "abs350aer_tpt-u-hxy-u",
+    "table_id": [
+        "3hr"
+    ],
+    "compound_name": [
+        "3hr.abs350aer"
+    ],
+    "frequency": [
+        "3hr"
+    ],
+    "long_name": [
+        "Ambient Aerosol Absorption Optical Thickness at 350 nm"
+    ],
+    "cell_measures": [
+        "area: areacella"
+    ],
+    "realm": [
+        "aerosol"
+    ]
+}

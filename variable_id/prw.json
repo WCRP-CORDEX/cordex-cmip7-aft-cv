@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "prw",
+    "long_name": "Water Vapor Path"
+}

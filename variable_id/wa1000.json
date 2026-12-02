@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "wa1000",
+    "long_name": "Upward Air Velocity at 1000hPa"
+}

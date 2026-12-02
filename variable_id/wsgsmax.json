@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "wsgsmax",
+    "long_name": "Daily Maximum Near-Surface Wind Speed of Gust"
+}

@@ -1,0 +1,6 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "was-50i",
+    "type": "region",
+    "description": "South Asia"
+}

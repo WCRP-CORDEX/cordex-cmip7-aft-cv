@@ -1,0 +1,7 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "thkcello",
+    "description": "'Thickness' means the vertical extent of a layer. 'Cell' refers to a model grid-cell.",
+    "long_name": "Ocean Model Cell Thickness"
+}

@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "rlut",
+    "long_name": "TOA Outgoing Longwave Radiation"
+}

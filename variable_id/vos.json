@@ -1,0 +1,7 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "vos",
+    "long_name": "Surface Y Velocity",
+    "standard_name": "surface_northward_sea_water_velocity"
+}

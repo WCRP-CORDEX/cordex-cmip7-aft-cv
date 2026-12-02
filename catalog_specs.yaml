@@ -1,0 +1,147 @@
+# STAC CATALOG SPECIFICATIONS
+
+version: v3.2.0
+
+catalog_properties:
+  name: stac
+  url_template: "https://stac-extensions.github.io/{extension_name}/{extension_version}/schema.json"
+  extensions:
+    - name: file
+      version: v2.1.0
+    - name: alternate-assets
+      version: v1.2.0
+  regex_id: '^CORDEX-CMIP6(\.[A-Za-z0-9-]+){10}\.v[0-9]{8}$'
+  regex_title: '^CORDEX-CMIP6(\.[A-Za-z0-9-]+){10}$'
+
+dataset_properties:
+  - source_collection: activity_id
+    catalog_field_value_type: string_array
+    is_required: true
+
+  - source_collection: contact
+    catalog_field_value_type: string
+    is_required: false
+
+  - source_collection: conventions
+    catalog_field_name: Conventions
+    catalog_field_value_type: string_array
+    is_required: false
+
+  - source_collection: domain_id
+    source_collection_key: description
+    catalog_field_name: domain
+    catalog_field_value_type: string
+    is_required: true
+
+  - source_collection: domain_id
+    catalog_field_value_type: string
+    is_required: true
+
+  - source_collection: null
+    catalog_field_name: driving_experiment
+    catalog_field_value_type: string
+    is_required: false
+
+  - source_collection: driving_experiment_id
+    catalog_field_value_type: string
+    is_required: true
+
+  - source_collection: driving_institution_id
+    catalog_field_value_type: string
+    is_required: true
+
+  - source_collection: driving_source_id
+    catalog_field_value_type: string
+    is_required: true
+
+  - source_collection: driving_variant_label
+    catalog_field_value_type: string
+    is_required: true
+
+  - source_collection: frequency
+    catalog_field_value_type: string
+    is_required: true
+
+  - source_collection: grid
+    catalog_field_value_type: string
+    is_required: true
+
+  - source_collection: institution_id
+    source_collection_key: description
+    catalog_field_name: institution
+    catalog_field_value_type: string
+    is_required: false
+
+  - source_collection: institution_id
+    catalog_field_value_type: string
+    is_required: true
+
+  - source_collection: license
+    catalog_field_value_type: string
+    is_required: true
+
+  - source_collection: mip_era
+    catalog_field_value_type: string
+    is_required: true
+
+  - source_collection: tracking_id
+    catalog_field_name: pid
+    catalog_field_value_type: string
+    is_required: true
+
+  - source_collection: product
+    catalog_field_value_type: string
+    is_required: true
+
+  - source_collection: project_id
+    catalog_field_value_type: string
+    is_required: true
+
+  - source_collection: source_id
+    catalog_field_value_type: string
+    is_required: true
+
+  - source_collection: source_type
+    catalog_field_value_type: string
+    is_required: true
+
+  - source_collection: variable_id
+    source_collection_key: standard_name
+    catalog_field_name: variable_cf_standard_name
+    catalog_field_value_type: string
+    is_required: true
+
+  - source_collection: variable_id
+    catalog_field_value_type: string
+    is_required: true
+
+  - source_collection: null
+    catalog_field_name: variable_long_name
+    catalog_field_value_type: string
+    is_required: true
+
+  - source_collection: variable_id
+    source_collection_key: units
+    catalog_field_name: variable_units
+    catalog_field_value_type: string
+    is_required: true
+
+  - source_collection: version_realization
+    catalog_field_value_type: string
+    is_required: true
+
+  - source_collection: version_realization_info
+    catalog_field_value_type: string
+    is_required: false
+
+file_properties:
+  - source_collection: tracking_id
+    catalog_field_value_type: string
+    is_required: true
+
+link_properties:
+  - rel: related
+    link_pattern: "^https?://errata.esgf.io/.*$"
+    link_type: "text/html"
+    title: "Errata issue"
+    is_required: false

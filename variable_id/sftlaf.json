@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "sftlaf",
+    "long_name": "Percentage of the Grid Cell Occupied by Lake"
+}

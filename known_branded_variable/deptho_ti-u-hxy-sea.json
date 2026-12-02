@@ -1,0 +1,26 @@
+{
+    "type": "known_branded_variable",
+    "@context": "000_context.jsonld",
+    "id": "deptho_ti-u-hxy-sea",
+    "table_id": [
+        "fx"
+    ],
+    "compound_name": [
+        "fx.deptho"
+    ],
+    "frequency": [
+        "fx"
+    ],
+    "long_name": [
+        "Sea Floor Depth Below Geoid"
+    ],
+    "comment": [
+        "Ocean bathymetry. Reported here is the sea floor depth for present day relative to z=0 geoid. Reported as missing for land grid cells."
+    ],
+    "cell_measures": [
+        "area: areacello"
+    ],
+    "realm": [
+        "ocean"
+    ]
+}

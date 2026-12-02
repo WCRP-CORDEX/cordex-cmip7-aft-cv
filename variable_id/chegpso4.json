@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "chegpso4",
+    "long_name": "Gas-Phase Production Rate of SO4"
+}

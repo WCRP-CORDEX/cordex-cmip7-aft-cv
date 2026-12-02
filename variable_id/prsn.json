@@ -1,0 +1,7 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "prsn",
+    "description": "At surface; includes precipitation of all forms of water in the solid phase",
+    "long_name": "Snowfall Flux"
+}

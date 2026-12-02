@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "tauuo",
+    "long_name": "Sea Water Surface Downward X Stress"
+}

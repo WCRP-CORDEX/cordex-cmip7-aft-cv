@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "clivi",
+    "long_name": "Ice Water Path"
+}

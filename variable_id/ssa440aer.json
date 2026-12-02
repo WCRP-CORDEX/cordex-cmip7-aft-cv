@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "ssa440aer",
+    "long_name": "Aerosol Single Scattering Albedo at 440 nm"
+}

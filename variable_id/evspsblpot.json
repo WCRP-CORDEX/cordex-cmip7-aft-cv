@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "evspsblpot",
+    "long_name": "Potential Evapotranspiration"
+}

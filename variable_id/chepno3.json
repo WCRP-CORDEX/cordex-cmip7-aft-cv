@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "chepno3",
+    "long_name": "Chemical Production of Dry Nitrate Aerosol"
+}

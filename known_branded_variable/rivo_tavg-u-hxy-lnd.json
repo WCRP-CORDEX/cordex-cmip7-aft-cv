@@ -1,0 +1,29 @@
+{
+    "type": "known_branded_variable",
+    "@context": "000_context.jsonld",
+    "id": "rivo_tavg-u-hxy-lnd",
+    "table_id": [
+        "day",
+        "mon"
+    ],
+    "compound_name": [
+        "day.rivo",
+        "mon.rivo"
+    ],
+    "frequency": [
+        "day",
+        "mon"
+    ],
+    "long_name": [
+        "River Discharge"
+    ],
+    "comment": [
+        "Outflow of River Water from Cell"
+    ],
+    "cell_measures": [
+        "area: areacellr"
+    ],
+    "realm": [
+        "river"
+    ]
+}

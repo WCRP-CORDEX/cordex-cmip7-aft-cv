@@ -1,0 +1,6 @@
+{
+    "type": "variable",
+    "@context": "000_context.jsonld",
+    "id": "va100",
+    "long_name": "Northward Wind at 100hPa"
+}
