@@ -109,7 +109,7 @@ def get_city_coordinates(city, country):
 
 
 def main():
-    with open(REPO_ROOT / "CORDEX-CMIP6_institution_id.json", "r") as file:
+    with open(REPO_ROOT / "CORDEX-CMIP7-AFT_institution_id.json", "r") as file:
         data = json.load(file)
 
     cities = []
@@ -172,11 +172,11 @@ def main():
     ax.set_axis_off()
 
     # ax.legend(handles=[
-    #    Patch(facecolor='#209790', label='Countries contributing to CORDEX-CMIP6'),
+    #    Patch(facecolor='#209790', label='Countries contributing to CORDEX-CMIP7-AFT'),
     #    Line2D([], [], color='#ffc941', marker='.', linestyle='', label='Institutions'),
     # ], loc='lower left')
 
-    ax.set_title("Modelling centers contributing to CORDEX-CMIP6", fontsize=14, pad=20)
+    ax.set_title("Modelling centers contributing to CORDEX-CMIP7-AFT", fontsize=14, pad=20)
     fig.savefig(
         REPO_ROOT / "docs" / "institution-map.svg", format="svg", bbox_inches="tight"
     )

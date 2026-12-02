@@ -7,8 +7,8 @@ on:
 
 #  push:
 #    paths:
-#      - 'CORDEX-CMIP6_source_id.json'
-#      - 'CORDEX-CMIP6_institution_id.json'
+#      - 'CORDEX-CMIP7-AFT_source_id.json'
+#      - 'CORDEX-CMIP7-AFT_institution_id.json'
 #    branches:
 #      - main
 

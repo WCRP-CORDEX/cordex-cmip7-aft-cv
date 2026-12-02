@@ -1,5 +1,5 @@
 name: Register new institution
-description: Register a new instituion conducting CORDEX-CMIP6 simulations for inclusion into CV.
+description: Register a new instituion conducting CORDEX-CMIP7-AFT simulations for inclusion into CV.
 title: "institution_id registration of ..."
 labels: ["Register institution_id"]
 body:
@@ -8,7 +8,7 @@ body:
     attributes:
       value: |
         Thanks for taking the time!
-        Please, read carefully the instructions below each field and check https://wcrp-cordex.github.io/cordex-cmip6-cv/CORDEX-CMIP6_institution_id.html for specific examples.
+        Please, read carefully the instructions below each field and check https://wcrp-cordex.github.io/cordex-cmip6-cv/CORDEX-CMIP7-AFT_institution_id.html for specific examples.
 
   - type: input
     id: institution_id

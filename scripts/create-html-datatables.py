@@ -264,7 +264,7 @@ link_header = (
     )
     + "</div>\n"
 )
-cordex_cv_repo = '<a href="https://github.com/WCRP-CORDEX/cordex-cmip6-cv">CORDEX-CMIP6 CV repository</a>'
+cordex_cv_repo = '<a href="https://github.com/WCRP-CORDEX/cordex-cmip6-cv">CORDEX-CMIP7-AFT CV repository</a>'
 display_options = {
     "source_id": {
         "columns": [
@@ -297,6 +297,6 @@ if __name__ == "__main__":
             f"{table_prefix}_{cv}.json",
             f"docs/{table_prefix}_{cv}.html",
             cv,
-            title=f"CORDEX-CMIP6 CV · {cv}",
+            title=f"CORDEX-CMIP7-AFT CV · {cv}",
             **opts,
         )

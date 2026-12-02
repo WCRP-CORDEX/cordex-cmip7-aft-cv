@@ -7,7 +7,7 @@ on:
 
   push:
     paths:
-      - 'CORDEX-CMIP6_*.json'
+      - 'CORDEX-CMIP7-AFT_*.json'
       - 'scripts/*.py'
     branches:
       - main

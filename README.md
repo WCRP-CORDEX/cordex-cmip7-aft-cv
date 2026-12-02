@@ -1,4 +1,4 @@
-# CORDEX-CMIP6 CV
+# CORDEX-CMIP7-AFT CV
 
 **Controlled Vocabulary (CV) for use in CORDEX.**
 
@@ -7,7 +7,7 @@ This repository contains tables of controlled vocabulary for the *cmorization* o
 * a manual trigger of the [update-cv github action](https://github.com/WCRP-CORDEX/cordex-cv/actions/workflows/update-cv.yaml)
 * a push event in this repo that updates one of the CV tables
 
-The aim is to have the `CORDEX-CMIP6_CV.json` table updated when, e.g., a new RCM model is registered in the `source_id.json` table or a new `institution_id` is required.
+The aim is to have the `CORDEX-CMIP7-AFT_CV.json` table updated when, e.g., a new RCM model is registered in the `source_id.json` table or a new `institution_id` is required.
 
 ## Registering Institutions, Models, or requesting changes to CVs:
 
@@ -28,9 +28,19 @@ To view current repository contents in HTML format, point your browser to:
 
 | target | URL |
 | :-- | :-- |
-| `institution_id` | [CORDEX-CMIP6_institution_id.html](https://wcrp-cordex.github.io/cordex-cmip6-cv/CORDEX-CMIP6_institution_id.html) |
-| `source_id` | [CORDEX-CMIP6_source_id.html](https://wcrp-cordex.github.io/cordex-cmip6-cv/CORDEX-CMIP6_source_id.html) |
+| `institution_id` | [CORDEX-CMIP7-AFT_institution_id.html](https://wcrp-cordex.github.io/cordex-cmip6-cv/CORDEX-CMIP7-AFT_institution_id.html) |
+| `source_id` | [CORDEX-CMIP7-AFT_source_id.html](https://wcrp-cordex.github.io/cordex-cmip6-cv/CORDEX-CMIP7-AFT_source_id.html) |
 
-The CVs build on logic that is described in the [CORDEX-CMIP6 Archiving Specifications for Dynamical Downscaling](https://doi.org/10.5281/zenodo.10961068) document.
+The CVs build on logic that is described in the [CORDEX-CMIP7-AFT Archiving Specifications for Dynamical Downscaling](https://doi.org/10.5281/zenodo.10961068) document.
 
-The controlled vocabularies for CORDEX-CMIP6 will be augmented (e.g., as new `institution_id`s and `source_id`s are registered), but there should be no changes in the existing vocabulary that would impair searches of and access to already published data or that would in any way invalidate published data.
+The controlled vocabularies for CORDEX-CMIP7-AFT will be augmented (e.g., as new `institution_id`s and `source_id`s are registered), but there should be no changes in the existing vocabulary that would impair searches of and access to already published data or that would in any way invalidate published data.
+
+## Updating the driving CVs
+
+Run `PYTHONPATH=scripts python -m cordex_cv.driving_cvs` from the repository root
+(or `update-driving-cvs` after `pip install -e scripts`, which needs a recent
+`pip` and `setuptools`) to refresh the driving source,
+institution, and experiment CVs from the CMIP7 esgvoc API. The refresh includes
+all current CMIP7 sources and institutions, and experiments named `historical`,
+`esm-hist`, `scen7-*`, or `esm-scen7-*`. Source entries do not infer institution
+affiliations.

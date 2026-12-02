@@ -1,5 +1,5 @@
 name: Register a new model
-description: Register a new model (source_id) for the CORDEX-CMIP6 CV.
+description: Register a new model (source_id) for the CORDEX-CMIP7-AFT CV.
 title: "source_id registration of ..."
 labels: ["Register source_id"]
 body:
@@ -8,7 +8,7 @@ body:
     attributes:
       value: |
         Thanks for taking the time!
-        Please, read carefully each of the placeholder instructions and check https://wcrp-cordex.github.io/cordex-cmip6-cv/CORDEX-CMIP6_source_id.html for specific examples.
+        Please, read carefully each of the placeholder instructions and check https://wcrp-cordex.github.io/cordex-cmip6-cv/CORDEX-CMIP7-AFT_source_id.html for specific examples.
 
   - type: input
     id: label
@@ -16,7 +16,7 @@ body:
       label: label
       description: >
         A short acronym that uniquely identifies your model and distinguishes
-        it from other versions used in CORDEX-CMIP6.
+        it from other versions used in CORDEX-CMIP7-AFT.
         Dots and spaces are allowed to improve legibility and reflect actual
         model names.
     validations:
@@ -53,7 +53,7 @@ body:
       description: >
         The type of model. Choose from the dropdown menu. If you feel that a new
         source type should be added, please, open first an issue requesting to update
-        https://github.com/WCRP-CORDEX/cordex-cmip6-cv/blob/main/CORDEX-CMIP6_source_type.json
+        https://github.com/WCRP-CORDEX/cordex-cmip6-cv/blob/main/CORDEX-CMIP7-AFT_source_type.json
       multiple: False
       options:
         - ARCM
@@ -80,7 +80,7 @@ body:
     attributes:
       label: activity_participation
       description: >
-        The CORDEX-CMIP6 activities that you intend to run experiment simulations.
+        The CORDEX-CMIP7-AFT activities that you intend to run experiment simulations.
         DD is for dynamical downscaling and ESD for empirical-statistical downscaling.
         Select all activities that apply.
       multiple: true
@@ -98,10 +98,10 @@ body:
       label: institution_id
       description: >
         Comma-separated list of all institutions (by institution_id) who are
-        responsible for one or more CORDEX-CMIP6 simulations with this
+        responsible for one or more CORDEX-CMIP7-AFT simulations with this
         specific `source_id`. Additional institutions can be added to the list
         as needed, but only institutions registered may be included.
-        See https://github.com/WCRP-CORDEX/cordex-cmip6-cv/blob/main/CORDEX-CMIP6_institution_id.json
+        See https://github.com/WCRP-CORDEX/cordex-cmip6-cv/blob/main/CORDEX-CMIP7-AFT_institution_id.json
     validations:
       required: true
 

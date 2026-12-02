@@ -11,7 +11,7 @@ def test_update_table():
 
     text = '{"institution_id": "GERICS", "institution": "Climate Service Center"}'
     entry = json.loads(text)
-    table_file = op.join(table_dir, "CORDEX-CMIP6_institution_id.json")
+    table_file = op.join(table_dir, "CORDEX-CMIP7-AFT_institution_id.json")
     with pytest.raises(DuplicateEntryError):
         update_table(entry, table_file, "institution_id")
 
@@ -28,7 +28,7 @@ def test_update_table():
         'https://creativecommons.org/licenses/by/4.0/).", "release_year": "2022", '
         '"source_id": "REMO2020", "source_type": "ARCM"}'
     )
-    table_file = op.join(table_dir, "CORDEX-CMIP6_source_id.json")
+    table_file = op.join(table_dir, "CORDEX-CMIP7-AFT_source_id.json")
     entry = json.loads(text)
     with pytest.raises(DuplicateEntryError):
         update_table(entry, table_file, "source_id")

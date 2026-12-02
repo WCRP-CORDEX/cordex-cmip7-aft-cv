@@ -43,8 +43,8 @@ def make_global_attrs_schema(prefix: str | None = None, enum: bool = False) -> d
     schema = {
         "$schema": "http://json-schema.org/draft-07/schema#",
         "$id": "cmip6-cordex-global-attrs-schema.json#",
-        "title": "CORDEX-CMIP6 metadata schema for global attributes",
-        "description": "JSON schema for global attributes of CORDEX-CMIP6 datasets. This schema is automatically "
+        "title": "CORDEX-CMIP7-AFT metadata schema for global attributes",
+        "description": "JSON schema for global attributes of CORDEX-CMIP7-AFT datasets. This schema is automatically "
         "generated from the CVs. Manual edits will be overwritten.",
         "type": "object",
         "properties": {},
@@ -116,7 +116,7 @@ def cv_to_property(cv: dict, enum: bool = False) -> dict:
 
 def read_cv(key: str) -> dict:
     """Read a CV file and return it as a dictionary."""
-    path = f"CORDEX-CMIP6_{key}.json"
+    path = f"CORDEX-CMIP7-AFT_{key}.json"
     with open(path) as f:
         return json.load(f)
 
@@ -124,5 +124,5 @@ def read_cv(key: str) -> dict:
 def create_json_schema():
     from .common import write_json
 
-    schema = make_global_attrs_schema(prefix="cordex6", enum=True)
+    schema = make_global_attrs_schema(prefix="cordex7aft", enum=True)
     write_json("global_attrs_schema.json", schema)

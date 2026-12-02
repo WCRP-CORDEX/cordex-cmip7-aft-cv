@@ -4,7 +4,7 @@ from collections import OrderedDict
 
 from cordex_cv import update_table
 
-table = "CORDEX-CMIP6_source_id.json"
+table = "CORDEX-CMIP7-AFT_source_id.json"
 table_name = "source_id"
 
 
