@@ -264,7 +264,7 @@ link_header = (
     )
     + "</div>\n"
 )
-cordex_cv_repo = '<a href="https://github.com/WCRP-CORDEX/cordex-cmip6-cv">CORDEX-CMIP7-AFT CV repository</a>'
+cordex_cv_repo = '<a href="https://github.com/WCRP-CORDEX/cordex-cmip7-aft-cv">CORDEX-CMIP7-AFT CV repository</a>'
 display_options = {
     "source_id": {
         "columns": [

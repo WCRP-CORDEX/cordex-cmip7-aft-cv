@@ -73,7 +73,7 @@ def _nominatim(location):
     # Online fallback, only created when the offline lookup fails
     global _geocode
     if _geocode is None:
-        geolocator = Nominatim(user_agent="cordex-cmip6-cv-institution-map", timeout=10)
+        geolocator = Nominatim(user_agent="cordex-cmip7-aft-cv-institution-map", timeout=10)
         _geocode = RateLimiter(
             geolocator.geocode,
             min_delay_seconds=1.1,

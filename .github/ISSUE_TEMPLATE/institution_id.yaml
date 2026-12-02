@@ -8,7 +8,7 @@ body:
     attributes:
       value: |
         Thanks for taking the time!
-        Please, read carefully the instructions below each field and check https://wcrp-cordex.github.io/cordex-cmip6-cv/CORDEX-CMIP7-AFT_institution_id.html for specific examples.
+        Please, read carefully the instructions below each field and check https://wcrp-cordex.github.io/cordex-cmip7-aft-cv/CORDEX-CMIP7-AFT_institution_id.html for specific examples.
 
   - type: input
     id: institution_id

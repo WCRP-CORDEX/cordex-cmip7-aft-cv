@@ -8,7 +8,7 @@ body:
     attributes:
       value: |
         Thanks for taking the time!
-        Please, read carefully each of the placeholder instructions and check https://wcrp-cordex.github.io/cordex-cmip6-cv/CORDEX-CMIP7-AFT_source_id.html for specific examples.
+        Please, read carefully each of the placeholder instructions and check https://wcrp-cordex.github.io/cordex-cmip7-aft-cv/CORDEX-CMIP7-AFT_source_id.html for specific examples.
 
   - type: input
     id: label
@@ -53,7 +53,7 @@ body:
       description: >
         The type of model. Choose from the dropdown menu. If you feel that a new
         source type should be added, please, open first an issue requesting to update
-        https://github.com/WCRP-CORDEX/cordex-cmip6-cv/blob/main/CORDEX-CMIP7-AFT_source_type.json
+        https://github.com/WCRP-CORDEX/cordex-cmip7-aft-cv/blob/main/CORDEX-CMIP7-AFT_source_type.json
       multiple: False
       options:
         - ARCM
@@ -101,7 +101,7 @@ body:
         responsible for one or more CORDEX-CMIP7-AFT simulations with this
         specific `source_id`. Additional institutions can be added to the list
         as needed, but only institutions registered may be included.
-        See https://github.com/WCRP-CORDEX/cordex-cmip6-cv/blob/main/CORDEX-CMIP7-AFT_institution_id.json
+        See https://github.com/WCRP-CORDEX/cordex-cmip7-aft-cv/blob/main/CORDEX-CMIP7-AFT_institution_id.json
     validations:
       required: true
 
