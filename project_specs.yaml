@@ -1,3 +1,3 @@
-project_id: cordex-cmip6
-description: Data Reference Syntax (DRS) specifications for Coordinated Regional Climate Downscaling Experiment (CORDEX) based on the Coupled Model Intercomparison Project Phase 6 (CMIP6)
-drs_name: CORDEX-CMIP6
+project_id: cordex-cmip7-aft
+description: Data Reference Syntax (DRS) specifications for the CORDEX CMIP7 Assessment Fast Track
+drs_name: CORDEX-CMIP7-AFT

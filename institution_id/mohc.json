@@ -1,6 +1,0 @@
-{
-    "@context": "000_context.jsonld",
-    "id": "mohc",
-    "type": "organisation",
-    "institution": "Met Office Hadley Centre, Exeter, UK"
-}

@@ -62,9 +62,9 @@ jobs:
             echo "registry_version=${REGISTRY_VERSION}" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Test cordex-cmip6 build
+      - name: Test cordex-cmip7-aft build
         if: steps.check.outputs.changed == 'true'
-        run: esgvoc test run cordex-cmip6 --branch esgvoc --universe-branch main
+        run: esgvoc test run cordex-cmip7-aft --branch esgvoc --universe-branch main
 
       - name: Compute next version
         if: steps.check.outputs.changed == 'true'
@@ -75,7 +75,7 @@ jobs:
         run: |
           set -e
 
-          CURRENT=$(gh api repos/WCRP-CMIP/esgvoc_registry/contents/cordex-cmip6.json \
+          CURRENT=$(gh api repos/WCRP-CMIP/esgvoc_registry/contents/cordex-cmip7-aft.json \
             --jq '.content' | base64 -d | python3 .github/scripts/ci_version.py fetch-current)
 
           NEXT=$(python3 .github/scripts/ci_version.py compute-next --current "${CURRENT}" --bump "${BUMP}")
@@ -136,9 +136,9 @@ jobs:
           \`\`\`bash
           gh workflow run publish.yml \\
             -R WCRP-CMIP/esgvoc_registry \\
-            -f project_id=cordex-cmip6 \\
+            -f project_id=cordex-cmip7-aft \\
             -f bump_type=${BUMP_TYPE} \\
-            -f project_repo=WCRP-CORDEX/cordex-cmip6-cv
+            -f project_repo=WCRP-CORDEX/cordex-cmip7-aft-cv
           \`\`\`
           EOF
           )

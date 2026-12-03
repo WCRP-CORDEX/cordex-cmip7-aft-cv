@@ -1,7 +1,7 @@
 schema_version: '1'
 project:
-  id: cordex-cmip6
-  name: CORDEX-CMIP6 Controlled Vocabulary
+  id: cordex-cmip7-aft
+  name: CORDEX-CMIP7-AFT Controlled Vocabulary
 cv_version: 1.0.0
 universe_version: 1.0.0
 esgvoc:

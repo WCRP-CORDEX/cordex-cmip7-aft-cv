@@ -16,7 +16,7 @@ jobs:
 
       - uses: ./.github/actions/setup-esgvoc
 
-      - name: Test cordex-cmip6 build
+      - name: Test cordex-cmip7-aft build
         env:
           BRANCH: ${{ github.event.pull_request.head.ref || github.head_ref || github.ref_name }}
           REPO: ${{ github.event.pull_request.head.repo.full_name }}
@@ -25,7 +25,7 @@ jobs:
           if [ -n "$REPO" ]; then
             REPO_FLAG="--repo $REPO"
           fi
-          esgvoc test run cordex-cmip6 $REPO_FLAG --branch "$BRANCH" --universe-branch esgvoc_dev
+          esgvoc test run cordex-cmip7-aft $REPO_FLAG --branch "$BRANCH" --universe-branch esgvoc_dev
 
       - name: Print publish command
         run: |
@@ -34,7 +34,7 @@ jobs:
           echo ""
           echo "  gh workflow run publish.yml \\"
           echo "    -R WCRP-CMIP/esgvoc_registry \\"
-          echo "    -f project_id=cordex-cmip6 \\"
+          echo "    -f project_id=cordex-cmip7-aft \\"
           echo "    -f bump_type=dev-latest \\"
-          echo "    -f project_repo=WCRP-CORDEX/cordex-cmip6-cv"
+          echo "    -f project_repo=WCRP-CORDEX/cordex-cmip7-aft-cv"
           echo "============================================"

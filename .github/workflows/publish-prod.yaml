@@ -35,11 +35,11 @@ jobs:
         with:
           extra-packages: pyyaml
 
-      - name: Test cordex-cmip6 build
+      - name: Test cordex-cmip7-aft build
         if: steps.skip_check.outputs.skip != 'true'
         env:
           BRANCH: ${{ github.ref_name }}
-        run: esgvoc test run cordex-cmip6 --branch "$BRANCH" --universe-branch main
+        run: esgvoc test run cordex-cmip7-aft --branch "$BRANCH" --universe-branch main
 
       - name: Get last published source SHA
         if: steps.skip_check.outputs.skip != 'true'
@@ -49,7 +49,7 @@ jobs:
         run: |
           set -e
           # Fetch source_sha of the latest stable release from the registry
-          SOURCE_SHA=$(gh api repos/WCRP-CMIP/esgvoc_registry/contents/cordex-cmip6.json \
+          SOURCE_SHA=$(gh api repos/WCRP-CMIP/esgvoc_registry/contents/cordex-cmip7-aft.json \
             --jq '.content' | base64 -d | python3 -c "
           import json, sys
           idx = json.load(sys.stdin)
@@ -132,9 +132,9 @@ jobs:
           \`\`\`bash
           gh workflow run publish.yml \\
             -R WCRP-CMIP/esgvoc_registry \\
-            -f project_id=cordex-cmip6 \\
+            -f project_id=cordex-cmip7-aft \\
             -f bump_type=${BUMP_TYPE} \\
-            -f project_repo=WCRP-CORDEX/cordex-cmip6-cv
+            -f project_repo=WCRP-CORDEX/cordex-cmip7-aft-cv
           \`\`\`
           EOF
           )

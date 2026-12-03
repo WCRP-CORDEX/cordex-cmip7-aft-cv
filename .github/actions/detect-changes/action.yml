@@ -109,7 +109,7 @@ runs:
       run: |
         set -e
 
-        CURRENT=$(gh api repos/WCRP-CMIP/esgvoc_registry/contents/cordex-cmip6.json \
+        CURRENT=$(gh api repos/WCRP-CMIP/esgvoc_registry/contents/cordex-cmip7-aft.json \
           --jq '.content' | base64 -d | python3 .github/scripts/ci_version.py fetch-current)
 
         echo "current_version=${CURRENT}" >> "$GITHUB_OUTPUT"

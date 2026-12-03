@@ -1,7 +1,7 @@
 [project]
-name = "cordex-cmip6-cvs"
+name = "cordex-cmip7-aft-cvs"
 version = "0.1.0"
-description = "Add your description here"
+description = "CORDEX-CMIP7-AFT controlled vocabularies for esgvoc"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
