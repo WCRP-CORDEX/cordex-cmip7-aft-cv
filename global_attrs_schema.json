@@ -113,12 +113,9 @@
         },
         "cordex7aft:driving_experiment_id": {
             "enum": [
+                "evaluation",
                 "esm-hist",
                 "esm-scen7-h",
-                "esm-scen7-h-AQ",
-                "esm-scen7-h-Aer",
-                "esm-scen7-h-ca2010fire",
-                "esm-scen7-h-ca2010fireaer",
                 "esm-scen7-h-ext",
                 "esm-scen7-hl",
                 "esm-scen7-hl-ext",
@@ -131,15 +128,9 @@
                 "esm-scen7-ml",
                 "esm-scen7-ml-ext",
                 "esm-scen7-vl",
-                "esm-scen7-vl-AQ",
-                "esm-scen7-vl-Aer",
                 "esm-scen7-vl-ext",
                 "historical",
                 "scen7-h",
-                "scen7-h-AQ",
-                "scen7-h-Aer",
-                "scen7-h-ca2010fire",
-                "scen7-h-ca2010fireaer",
                 "scen7-h-ext",
                 "scen7-hl",
                 "scen7-hl-ext",
@@ -151,10 +142,7 @@
                 "scen7-m-ext",
                 "scen7-ml",
                 "scen7-ml-ext",
-                "scen7-vl",
-                "scen7-vl-AQ",
-                "scen7-vl-Aer",
-                "scen7-vl-ext"
+                "scen7-vl"
             ]
         },
         "cordex7aft:driving_experiment": {
