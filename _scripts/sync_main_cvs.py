@@ -35,7 +35,15 @@ def load_main_collection(ref: str, collection: str) -> dict[str, Any]:
         text=True,
         encoding="utf-8",
     )
-    payload = json.loads(result.stdout)
+    try:
+        payload = json.loads(result.stdout)
+    except json.JSONDecodeError as exc:
+        raise ValueError(
+            f"{ref}:{path}: invalid JSON at line {exc.lineno}, "
+            f"column {exc.colno}: {exc.msg}"
+        ) from exc
+    if not isinstance(payload, dict) or collection not in payload:
+        raise ValueError(f"{ref}:{path} must contain a {collection} object")
     entries = payload[collection]
     if not isinstance(entries, dict) or not entries:
         raise ValueError(f"{ref}:{path} must contain a non-empty {collection} object")
@@ -148,7 +156,11 @@ def main() -> None:
             descriptors[descriptor] = ev.get_all_terms_in_data_descriptor(descriptor)
             if not descriptors[descriptor]:
                 raise ValueError(f"Universe descriptor {descriptor!r} has no terms")
-        entries = load_main_collection(ref, collection)
+        try:
+            entries = load_main_collection(ref, collection)
+        except ValueError as exc:
+            errors.append(str(exc))
+            continue
         planned, stale, issues = plan_collection(ROOT, collection, entries, descriptors[descriptor])
         changes.update(planned)
         errors.extend(issues)

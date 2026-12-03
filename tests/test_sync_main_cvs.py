@@ -1,7 +1,8 @@
 import importlib.util
 import json
+import sys
 from pathlib import Path
-from types import SimpleNamespace
+from types import ModuleType, SimpleNamespace
 
 import pytest
 
@@ -103,3 +104,50 @@ def test_plan_rejects_unsafe_universe_identifiers(tmp_path, identifier):
 
     assert not changes
     assert "Invalid universe identifier" in errors[0]
+
+
+def test_invalid_main_json_includes_file_and_location(monkeypatch):
+    monkeypatch.setattr(
+        sync.subprocess,
+        "run",
+        lambda *args, **kwargs: SimpleNamespace(stdout='{"driving_experiment_id": {"x": "y",}}'),
+    )
+
+    with pytest.raises(ValueError, match=r"main:CORDEX-CMIP7-AFT_driving_experiment_id\.json: invalid JSON at line 1, column"):
+        sync.load_main_collection("main", "driving_experiment_id")
+
+
+def test_invalid_collection_does_not_stop_report_or_allow_writes(tmp_path, monkeypatch, capsys):
+    directory = collection(tmp_path, "institution_id")
+    fake_esgvoc = ModuleType("esgvoc")
+    fake_api = ModuleType("esgvoc.api")
+    fake_api.get_all_terms_in_data_descriptor = lambda descriptor: [
+        SimpleNamespace(id="ifca", drs_name="IFCA")
+    ]
+    fake_esgvoc.api = fake_api
+    monkeypatch.setitem(sys.modules, "esgvoc", fake_esgvoc)
+    monkeypatch.setitem(sys.modules, "esgvoc.api", fake_api)
+    monkeypatch.setattr(sync, "ROOT", tmp_path)
+    monkeypatch.setattr(
+        sync.subprocess, "run", lambda *args, **kwargs: SimpleNamespace(stdout="commit\n")
+    )
+
+    def load_collection(ref, name):
+        if name == "driving_experiment_id":
+            raise ValueError("invalid experiment JSON")
+        return {"IFCA": "IFCA description"}
+
+    monkeypatch.setattr(sync, "load_main_collection", load_collection)
+    monkeypatch.setattr(
+        sys, "argv",
+        ["sync_main_cvs.py", "--write", "--collection", "driving_experiment_id",
+         "--collection", "institution_id"],
+    )
+
+    with pytest.raises(SystemExit, match="no changes written"):
+        sync.main()
+
+    output = capsys.readouterr().out
+    assert "ADD institution_id/ifca.json" in output
+    assert "ERROR invalid experiment JSON" in output
+    assert not (directory / "ifca.json").exists()
