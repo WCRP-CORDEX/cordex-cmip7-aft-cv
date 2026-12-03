@@ -151,3 +151,23 @@ def test_invalid_collection_does_not_stop_report_or_allow_writes(tmp_path, monke
     assert "ADD institution_id/ifca.json" in output
     assert "ERROR invalid experiment JSON" in output
     assert not (directory / "ifca.json").exists()
+
+
+def test_driving_sources_are_blocked_until_descriptor_is_resolved(tmp_path, monkeypatch, capsys):
+    fake_esgvoc = ModuleType("esgvoc")
+    fake_api = ModuleType("esgvoc.api")
+    fake_esgvoc.api = fake_api
+    monkeypatch.setitem(sys.modules, "esgvoc", fake_esgvoc)
+    monkeypatch.setitem(sys.modules, "esgvoc.api", fake_api)
+    monkeypatch.setattr(sync, "ROOT", tmp_path)
+    monkeypatch.setattr(
+        sync.subprocess, "run", lambda *args, **kwargs: SimpleNamespace(stdout="commit\n")
+    )
+    monkeypatch.setattr(
+        sys, "argv", ["sync_main_cvs.py", "--write", "--collection", "driving_source_id"]
+    )
+
+    with pytest.raises(SystemExit, match="no changes written"):
+        sync.main()
+
+    assert "CMIP7 models and ERA5 use different universe descriptors" in capsys.readouterr().out

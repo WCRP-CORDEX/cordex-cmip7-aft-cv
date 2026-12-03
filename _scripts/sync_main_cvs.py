@@ -151,6 +151,13 @@ def main() -> None:
     changes: dict[Path, dict[str, Any]] = {}
     errors: list[str] = []
     for collection in args.collection or COLLECTIONS:
+        if collection == "driving_source_id":
+            errors.append(
+                "driving_source_id: synchronization is blocked because CMIP7 models "
+                "and ERA5 use different universe descriptors; the collection "
+                "representation must be resolved first"
+            )
+            continue
         descriptor = COLLECTIONS[collection]
         if descriptor not in descriptors:
             descriptors[descriptor] = ev.get_all_terms_in_data_descriptor(descriptor)

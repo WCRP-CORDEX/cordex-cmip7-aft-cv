@@ -26,6 +26,13 @@ Review and remove obsolete entries separately. The sync covers activity, domain,
 frequency, source type, source, institution and driving collections; it does
 not synchronize variable tables or all source metadata.
 
+`driving_source_id` synchronization is currently blocked: CMIP7 driving models
+and ERA5 refer to different universe descriptors, and their shared collection
+representation needs to be resolved. Some driving institutions also exist only
+as universe `institution` terms, not `organisation` terms; corresponding
+organisation terms are needed to retain them in this collection. Other
+collections can be synchronized separately using `--collection`.
+
 ## Registration and release
 
 The project refers to the proposed WCRP-universe `mip_era` term
