@@ -1,0 +1,6 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "scen7-ml",
+    "type": "experiment",
+    "experiment": "CMIP7 ScenarioMIP Medium-to-Low emission scenario - A scenario exploring a delayed increase in mitigation efforts, short of the Paris temperature goal but achieving net-zero CO2 emissions by the end of the century. Run with prescribed carbon dioxide concentrations (for prescribed carbon dioxide emissions, see `esm-scen7-ml`)."
+}

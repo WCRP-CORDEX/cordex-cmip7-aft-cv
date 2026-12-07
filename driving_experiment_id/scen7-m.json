@@ -1,0 +1,6 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "scen7-m",
+    "type": "experiment",
+    "experiment": "CMIP7 ScenarioMIP Medium emission scenario - A middle scenario exploring consequences of extending current policies and trends into the future. Run with prescribed carbon dioxide concentrations (for prescribed carbon dioxide emissions, see `esm-scen7-m`)."
+}

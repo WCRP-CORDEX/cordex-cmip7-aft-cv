@@ -1,0 +1,6 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "scen7-h-ext",
+    "type": "experiment",
+    "experiment": "Extension of `scen7-h` beyond 2100."
+}

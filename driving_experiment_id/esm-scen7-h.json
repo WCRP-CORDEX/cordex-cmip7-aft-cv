@@ -1,0 +1,6 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "esm-scen7-h",
+    "type": "experiment",
+    "experiment": "CMIP7 ScenarioMIP High emission scenario - A scenario with emissions as high as judged to be plausible, based on assuming developments that include a rollback of current mitigation policies. This scenario is expected to result in forcings below SSP5-8.5. Run with prescribed carbon dioxide emissions (for prescribed carbon dioxide concentrations, see `scen7-h`)."
+}
