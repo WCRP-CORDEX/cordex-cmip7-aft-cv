@@ -1,8 +1,8 @@
 {
     "source_type": {
-        "ARCM": "atmospheric regional climate model, including a land model",
+        "AGCM": "atmospheric general circulation model run with prescribed ocean surface conditions and usually a model of the land surface",
+        "AOGCM": "coupled atmosphere-ocean global climate model, additionally including explicit representation of at least the land and sea ice",
         "AORCM": "atmosphere-ocean regional climate model",
-        "AGCM": "atmosphere global climate model including variable resolution",
-        "AOGCM": "atmosphere-ocean global climate model including variable resolution"
+        "ARCM": "atmosphere global climate model including variable resolution"
     }
 }

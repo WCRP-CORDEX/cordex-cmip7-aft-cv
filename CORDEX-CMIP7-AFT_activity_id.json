@@ -1,7 +1,7 @@
 {
-  "activity_id": {
-    "DD": "Dynamical downscaling on standard CORDEX continental domains (CORDEX-Domain)",
-    "ESD": "Empirical-statistical downscaling",
-    "CPRCM": "Convection-Permitting Regional Climate Modelling"
-   }
+    "activity_id": {
+        "CPRCM": "Convection-Permitting Regional Climate Modelling",
+        "DD": "Dynamical downscaling",
+        "ESD": "Empirical-statistical downscaling"
+    }
 }

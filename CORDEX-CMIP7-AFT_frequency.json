@@ -1,11 +1,11 @@
 {
     "frequency": {
-        "1hr": "sampled hourly",
-        "3hr": "3 hourly samples",
-        "6hr": "6 hourly samples",
-        "day": "daily mean samples",
-        "fx": "fixed (time invariant) field",
-        "mon": "monthly mean samples",
-        "yr": "annual mean samples"
+        "1hr": "Hourly samples.",
+        "3hr": "Three hourly samples.",
+        "6hr": "Six hourly samples.",
+        "day": "Daily samples.",
+        "fx": "Fixed field i.e. no time dimension and therefore no applicable frequency information.",
+        "mon": "Monthly samples. Note that this means that the time interval between each sample is not constant for some calendars.",
+        "yr": "Yearly (i.e. annual) samples. Note that this means that the time interval between each sample is not constant for some calendars."
     }
 }
