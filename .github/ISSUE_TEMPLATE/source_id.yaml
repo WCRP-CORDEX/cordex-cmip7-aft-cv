@@ -124,6 +124,7 @@ body:
       multiple: false
       options:
         - CC0
-        - CC BY 4.0
+        - CC-BY-4.0
+      default: CC-BY-4.0
     validations:
       required: true
