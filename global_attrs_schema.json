@@ -275,6 +275,7 @@
         },
         "cordex7aft:institution_id": {
             "enum": [
+                "GERICS",
                 "IFCA"
             ]
         },
