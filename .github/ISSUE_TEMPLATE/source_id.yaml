@@ -125,6 +125,6 @@ body:
       options:
         - CC0
         - CC-BY-4.0
-      default: CC-BY-4.0
+      default: 1
     validations:
       required: true
