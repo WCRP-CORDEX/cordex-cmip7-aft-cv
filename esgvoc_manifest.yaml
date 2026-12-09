@@ -3,8 +3,15 @@ project:
   id: cordex-cmip7-aft
   name: CORDEX-CMIP7-AFT Controlled Vocabulary
 cv_version: 0.1.0
-universe_version: 3.4.12
+universe_version: 3.4.13
 esgvoc:
   min_version: 7.4.0
 release_notes: |
-  Initial manifest.
+  - catalog_specs.yaml: updated
+  - project_specs.yaml: updated
+  - activity_id: 1 removed
+  - driving_experiment_id: 28 added, 1 modified, 5 removed
+  - institution_id: 55 removed
+  - mip_era: 1 added
+  - project_id: 1 added
+  - source_id: 53 removed
