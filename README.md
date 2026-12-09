@@ -33,6 +33,20 @@ as universe `institution` terms, not `organisation` terms; corresponding
 organisation terms are needed to retain them in this collection. Other
 collections can be synchronized separately using `--collection`.
 
+## Building the CMOR CV table from esgvoc
+
+`_scripts/esgvoc_to_cmor_cv.py` builds `CORDEX-CMIP7-AFT_CV.json`, with the
+same layout as the table `create-cv` builds on `main`, using only the esgvoc
+snapshot of the project (no JSON file of this repository is read):
+
+```sh
+uv run _scripts/esgvoc_to_cmor_cv.py                       # latest release
+uv run _scripts/esgvoc_to_cmor_cv.py --version dev-latest  # esgvoc_dev
+```
+
+Add `--compare <CV.json>` to list the differences with another table, e.g. the
+one built on `main`.
+
 ## Registration and release
 
 The project refers to the proposed WCRP-universe `mip_era` term
