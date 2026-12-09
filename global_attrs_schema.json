@@ -300,6 +300,7 @@
         },
         "cordex7aft:source_id": {
             "enum": [
+                "REMO2020-2-3-L27-iMOVE",
                 "WRF461U"
             ]
         },
