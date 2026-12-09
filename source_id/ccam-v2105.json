@@ -1,9 +1,0 @@
-{
-    "@context": "000_context.jsonld",
-    "id": "ccam-v2105",
-    "type": "source",
-    "source": [
-        "Conformal Cubic Atmospheric Model version 2105 (2022)",
-        "Conformal Cubic Atmospheric Model version 2105"
-    ]
-}

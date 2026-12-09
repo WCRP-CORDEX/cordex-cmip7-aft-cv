@@ -1,9 +1,0 @@
-{
-    "@context": "000_context.jsonld",
-    "id": "ccam-v2307conv21-sn",
-    "type": "source",
-    "source": [
-        "Conformal Cubic Atmospheric Model version 2307 configuration 2021, with spectral nudging (2023)",
-        "Conformal Cubic Atmospheric Model version 2307 configuration 2021, with spectral nudging"
-    ]
-}

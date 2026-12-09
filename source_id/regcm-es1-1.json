@@ -1,9 +1,0 @@
-{
-    "@context": "000_context.jsonld",
-    "id": "regcm-es1-1",
-    "type": "source",
-    "source": [
-        "The Regional Earth System Model RegCM-ES version 1.1 based on RegCM v5.0, MITgcm v6.9d and CHyM (2025)",
-        "The Regional Earth System Model RegCM-ES version 1.1 based on RegCM v5.0, MITgcm v6.9d and CHyM"
-    ]
-}

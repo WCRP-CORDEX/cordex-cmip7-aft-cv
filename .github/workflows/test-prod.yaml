@@ -19,7 +19,7 @@ jobs:
 
       - uses: ./.github/actions/setup-esgvoc
 
-      - name: Test cordex-cmip6 build
+      - name: Test cordex-cmip7-aft build
         env:
           BRANCH: ${{ github.event.pull_request.head.ref || github.head_ref }}
           REPO: ${{ github.event.pull_request.head.repo.full_name }}
@@ -28,7 +28,7 @@ jobs:
           if [ -n "$REPO" ]; then
             REPO_FLAG="--repo $REPO"
           fi
-          esgvoc test run cordex-cmip6 $REPO_FLAG --branch "$BRANCH" --universe-branch main
+          esgvoc test run cordex-cmip7-aft $REPO_FLAG --branch "$BRANCH" --universe-branch main
 
       - name: Detect changes
         id: changes

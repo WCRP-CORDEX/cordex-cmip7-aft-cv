@@ -1,0 +1,6 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "scen7-ln",
+    "type": "experiment",
+    "experiment": "CMIP7 ScenarioMIP Low-to-Negative emission scenario - A scenario with a higher overshoot of the 1.5C goal, followed by stringent climate policies resulting in net-negative greenhouse gas emissions to return to lower warming levels, thus supporting research into the reversibility of climate outcomes and their impacts. Run with prescribed carbon dioxide concentrations (for prescribed carbon dioxide emissions, see `esm-scen7-ln`)."
+}

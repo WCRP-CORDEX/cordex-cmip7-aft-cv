@@ -1,0 +1,5 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "cordex_cmip7_aft",
+    "type": "mip_era"
+}

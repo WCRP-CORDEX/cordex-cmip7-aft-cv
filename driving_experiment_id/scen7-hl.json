@@ -1,0 +1,6 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "scen7-hl",
+    "type": "experiment",
+    "experiment": "CMIP7 ScenarioMIP High-to-Low emission scenario - A scenario that follows approximately the same emissions pathway as the High, but changes course in the second half of the century, applying strong mitigation measures to reach net zero CO2 emissions by 2100. Run with prescribed carbon dioxide concentrations (for prescribed carbon dioxide emissions, see `esm-scen7-hl`)."
+}

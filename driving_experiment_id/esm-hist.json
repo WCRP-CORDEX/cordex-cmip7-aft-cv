@@ -1,0 +1,6 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "esm-hist",
+    "type": "experiment",
+    "experiment": "Simulation of the climate of the recent past (typically meaning 1850 to present-day) with prescribed carbon dioxide emissions (for prescribed carbon dioxide concentrations, see `historical`)."
+}
