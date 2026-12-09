@@ -33,19 +33,17 @@ as universe `institution` terms, not `organisation` terms; corresponding
 organisation terms are needed to retain them in this collection. Other
 collections can be synchronized separately using `--collection`.
 
-## Building the CMOR CV table from esgvoc
+## Rebuilding main from esgvoc
 
-`_scripts/esgvoc_to_cmor_cv.py` builds `CORDEX-CMIP7-AFT_CV.json`, with the
-same layout as the table `create-cv` builds on `main`, using only the esgvoc
-snapshot of the project (no JSON file of this repository is read):
+`_scripts/esgvoc_to_main.py` rebuilds the JSON CV files of `main`
+(`CORDEX-CMIP7-AFT_<collection>.json`, `mip_era.json`) in their current format,
+from the esgvoc snapshot of the project only. The tooling of `main` (`create-cv`,
+`create-json-schema`, HTML pages) then runs unchanged on them:
 
 ```sh
-uv run _scripts/esgvoc_to_cmor_cv.py                       # latest release
-uv run _scripts/esgvoc_to_cmor_cv.py --version dev-latest  # esgvoc_dev
+uv run _scripts/esgvoc_to_main.py -o <main checkout>                       # latest release
+uv run _scripts/esgvoc_to_main.py -o <main checkout> --version dev-latest  # esgvoc_dev
 ```
-
-Add `--compare <CV.json>` to list the differences with another table, e.g. the
-one built on `main`.
 
 ## Registration and release
 
