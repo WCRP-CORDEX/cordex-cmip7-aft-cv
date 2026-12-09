@@ -3,8 +3,8 @@ project:
   id: cordex-cmip7-aft
   name: CORDEX-CMIP7-AFT Controlled Vocabulary
 cv_version: 0.1.0
-universe_version: 3.4.12
+universe_version: 3.4.13
 esgvoc:
   min_version: 7.4.0
 release_notes: |
-  Initial manifest.
+  - Initial release of the CORDEX-CMIP7-AFT controlled vocabulary for esgvoc.
