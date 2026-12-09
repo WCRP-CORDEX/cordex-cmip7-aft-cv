@@ -9,7 +9,7 @@ table_name = "source_id"
 
 
 licenses = {
-    "CC BY 4.0": "Creative Commons Attribution 4.0 International License (CC BY 4.0; https://creativecommons.org/licenses/by/4.0).",
+    "CC-BY-4.0": "Creative Commons Attribution 4.0 International License (CC BY 4.0; https://creativecommons.org/licenses/by/4.0).",
     "CC0": "Creative Commons 1.0 Universal (CC0; https://creativecommons.org/publicdomain/zero/1.0).",
 }
 
