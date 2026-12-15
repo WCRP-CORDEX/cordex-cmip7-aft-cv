@@ -34,3 +34,7 @@ To view current repository contents in HTML format, point your browser to:
 The CVs build on logic that is described in the [CORDEX-CMIP7-AFT Archiving Specifications for Dynamical Downscaling](https://doi.org/10.5281/zenodo.10961068) document.
 
 The controlled vocabularies for CORDEX-CMIP7-AFT will be augmented (e.g., as new `institution_id`s and `source_id`s are registered), but there should be no changes in the existing vocabulary that would impair searches of and access to already published data or that would in any way invalidate published data.
+
+## References
+
+Troussellier, L., Nicholls, Z., Controlled Vocabularies Task Team members, & Dingley, B. (2026). Esgvoc Ecosystem Governance & Decision Map. Zenodo. https://doi.org/10.5281/zenodo.25097602
